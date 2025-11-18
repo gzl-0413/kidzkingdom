@@ -1,0 +1,54 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 1 May 2024, 6:29:52 pm
+    Author     : Yuki
+*/
+
+.record-table{
+    margin: 0 !important;
+    padding: 0;
+    width: 685px !important;
+}
+
+.record-table thead{
+    position: sticky;
+    top: 0;
+}
+
+.ctg-prod{
+    margin: 0;
+    margin-top: 10px;
+    padding: 0;
+    overflow: auto;
+    height: 300px !important;
+}
+
+.important{
+    color: red;
+    font-style: bold;
+}
+
+.errMsg{
+    color: red;
+}
+
+.prod-img{
+    height: 150px;
+    width: 150px;
+}
+
+.staff-form .important{
+    display: none;
+}
+
+.staff-form table td input{
+    border: none;
+    background-color: white;
+}
+
+#notRecord td{
+    height: 240px !important;
+}

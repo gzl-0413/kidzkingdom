@@ -1,0 +1,44 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 21 Apr 2024, 10:38:21 am
+    Author     : Yuki
+*/
+
+.table{
+    height: 505px;
+    overflow: auto;
+    margin: 10px 0px;
+}
+
+.record-table{
+    margin: auto;
+    font-size: 24px;    
+    border-collapse: collapse;
+    font-family: 'Palatino';
+}
+
+.record-table thead{
+    background-color: #5BBCFF;
+}
+
+.record-table tbody{
+    background-color: #C4E4FF;
+}
+
+.record-table th, .record-table td{
+    padding: 10px;
+    text-align: center;
+    border: 1px solid black;
+}
+
+.record-table tbody tr:hover{
+    background-color: #387ADF;
+    color: white;
+}
+
+.record-table tbody tr{
+    cursor: pointer;
+}

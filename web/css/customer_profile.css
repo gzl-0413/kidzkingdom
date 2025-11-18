@@ -1,0 +1,89 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 23 Apr 2024, 3:37:13 pm
+    Author     : USER
+*/
+/* customer_profile.css */
+
+body {
+    font-size: 18px;
+    font-family: "Times New Roman", Times, serif;
+
+}
+
+.centered-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+}
+
+.profile_outer_container {
+    width: 650px;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #dad6d66e;
+    box-shadow: -7px -7px 10px white,
+        5px 5px 10px rgba(0, 0, 0, 0.585);
+}
+
+.profile_inner_container {
+    width: 450px;
+}
+
+.profile-picture img, #original-Propicture {
+    width: 300px;
+    height: 300px;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+strong {
+    font-size: 20px;
+}
+
+p {
+    padding: 1px 0px;
+}
+
+input[type="text"],
+[type="email"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    box-sizing: border-box;
+    font-size: 18px;
+    font-family: "Times New Roman", Times, serif;
+        background-color: #dad6d62e;
+    box-shadow: inset -5px -5px 10px white,
+        inset 1.5px 1.5px 10px rgba(0, 0, 0, 0.485);
+}
+
+input[type="submit"], .formBtn {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    font-family: "Times New Roman", Times, serif;
+    background-color: rgb(218, 214, 214);
+    border-radius: 20px;
+    box-shadow: -5px -5px 10px white,
+        5px 5px 10px rgba(0, 0, 0, 0.485);
+}
+
+input[type="submit"]:hover,
+.formBtn:hover {
+    background-color: #c2baba;
+}
+

@@ -1,0 +1,130 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 8 Apr 2024, 11:05:44 pm
+    Author     : Wen Ling
+*/
+h1{
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 60px;
+    text-align: center;
+    padding-top: 20px !important;
+}
+
+.main-content .rating{
+    margin: 20px auto;
+    border-radius: 20px;
+    padding: 10px;
+    clear:both;
+    /*jx here*/
+    width:1000px;
+}
+.starRating {
+    display: flex;
+    flex-direction: row-reverse;
+    float:left;
+}
+table.rating th,
+table.rating td {
+    font-family: Times New Roman;
+    font-size: 20px;
+}
+
+table.rating th {
+    text-align: left;
+}
+
+.starRating input[type="radio"] {
+    display: none;
+}
+.starRating label {
+    cursor: pointer;
+    color: #ccc;
+    font-size: 24px;
+    padding: 10px;
+}
+.starRating input[type="radio"]:checked ~ label {
+    color: #ffdd00;
+}
+
+.exit{
+    color: red; /* Setting fill color */
+}
+
+
+.exit:hover{
+    color: black;
+}
+
+.comment{
+    border: 3px solid black;
+    border-radius: 10px;
+}
+
+.submit,.del,.reset,.edit,.go_back{
+    border: 2px solid #e8b651;
+    color:#FFFAF0;
+    background-color: #e8b651;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    border-radius: 5px;
+    margin-left: 50px;
+    width: 120px;
+    font-weight: bold;
+}
+
+.del,.edit{
+    padding: 1.5px 10px;
+    text-decoration: none;
+}
+
+.submit:hover,.del:hover,.reset:hover,.edit:hover,.go_back:hover{
+    border: 2px solid #e8b651;
+    background-color: #FFFAF0;
+    color: #e8b651;
+    font-size: 18px;
+    font-family:Times New Roman;
+    font-size: 25px;
+    transform: scale(1.1);
+}
+
+.star{
+    color:yellow;
+}
+
+.imgFile{
+    height: 150px;    
+}
+
+.prodImg{
+    border-radius: 20%;
+    margin: 20px;
+}
+
+.cancelImgBtn{
+    color: red;
+}
+
+.cancelImg{
+    margin: 20px auto; /* Horizontal centering */
+    display: flex;
+    justify-content: center; /* Vertical centering */
+    align-items: center; /* Vertical centering */
+    flex-direction: column; /* Stack children vertically */
+}
+.go_back{
+    margin: 0 20px;
+}
+.go_back,.update{
+    float:right;
+}
+
+/*jx here*/
+textarea,#images{
+    font-family: Times New Roman;
+    font-size: 18px;
+}
+

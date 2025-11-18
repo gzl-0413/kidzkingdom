@@ -1,0 +1,295 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 8 Apr 2024, 5:19:07 am
+    Author     : Yuki
+*/
+
+.directory-bar{
+    font-size: 18px;
+    font-family: "Times New Roman";    
+}
+
+#main-img img{
+    width: 350px;
+    height: 400px;
+    margin: 0px 75px;
+}
+
+.display-img{
+    width: 500px;
+    margin: 10px;
+    margin-right: 30px;
+    position: relative;
+    float: left;
+}
+
+#main-img{
+    width: 500px;
+}
+
+.img-bar{
+    width: 500px;
+    height: 115px;
+    display: flex;
+    overflow-x: auto; /*Enable horizontal scrolling */
+    overflow-y: hidden; /*Hide vertical scrollbar */
+    white-space: nowrap; /* Prevent thumbnails from wrapping */
+    -ms-overflow-style: none;  /* Hide scrollbar in IE/Edge */
+    scrollbar-width: none;  /* Hide scrollbar in Firefox */    
+}
+
+.img-bar img{
+    height: 100px;
+    margin: 5px;
+    cursor: pointer;
+    border: 1px solid #ccc; /* Add border to each thumbnail */
+}
+
+.img-bar img:hover{
+    transform: scale(1.1);
+}
+
+.img-bar .active{
+    border-color:rgb(102, 140, 255);
+    box-shadow: 0px 0px 5px rgb(0, 64, 255);
+}
+
+.arrow {
+    position: absolute;
+    bottom: 0%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 999;
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 5px;
+    font-size: 50px;    
+}
+
+#leftArrow {
+    left: 0;
+}
+
+#rightArrow {
+    right: 0;
+}
+
+.main-content::after, .desc::after, .orgPrice::after, .percentage::after, .qty-addCart::after{
+    clear: both;
+    content: "";
+    display: table;
+}
+
+h2{
+    margin: 0;
+    padding: 10px 0px;
+    font-family: 'Palatino';
+    font-size: 32px;
+    text-align: justify;
+}
+
+.desc{
+    margin: 10px 0px;
+    padding: 0px 10px;
+    height: 520px;
+    overflow: auto;
+    
+}
+
+#prodID{
+    font-size: 20px;
+}
+
+#prodID a, #starRate a{
+    color: blue;;
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.qty-addCart{
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.qty-addCart p{
+    color: red;
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+.qtyBtn {
+    font-size: 30px;
+    margin-top: 20px;
+    background-color: gray;
+    color: white;
+}
+
+.qty-addCart input{
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    width: 50px;
+    text-align: center;
+}
+
+.qtyBtn.add{
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+    margin-left: 10px;
+}
+
+.qtyBtn.minus{
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.qtyBtn:hover{
+    background-color: white;
+    color: gray;
+    transform: scale(1.1);
+}
+
+.qty{
+    float: left;
+}
+
+.addCartBtn{
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-left: 50px;
+    width: 220px;
+    font-weight: bold;
+    background-color: rgb(153, 187, 255);
+}
+
+.addCartBtn:hover{
+    background-color: rgb(0, 64, 255);
+    border-color: rgb(0, 64, 255);
+    color: white;
+    transform: scale(1.1);
+}
+
+#detail{
+    font-size: 18px;
+    text-align: justify;
+    padding: 10px 0px;
+    margin: 0;
+}
+
+.outOfStock{
+    width: 350px;
+    height: 400px;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 100; 
+    position: absolute;
+    margin: 0px;
+    left: 75px;
+}
+
+.outOfStock h2{
+    position: absolute;    
+    left: 30px;
+    color: rgb(253, 186, 186);
+    transform: rotate(45deg);
+    top: 150px;
+    font-size: 36px;
+}
+
+#discount{
+    color: red;
+    float: left;
+    padding-right: 10px;
+}
+
+.orgPrice{
+    font-size: 24px;
+    font-family: "Times New Roman";
+    text-align: center;
+    text-decoration: line-through;
+    color: black;
+    float: left;
+    position: relative;
+    top: 20px;
+    padding-right: 10px;
+}
+
+.percentage{
+    font-size: 24px;
+    font-family: "Times New Roman";
+    color: red;
+    position: relative;
+    top: 15px;
+}
+
+.star {
+    color:yellow;
+}
+
+.rating{
+    clear:both;
+    margin:-40px 0;
+}
+.avg{
+    vertical-align: super;
+    margin-left:20px;
+    font-size: 20px;
+}
+
+.eachOfReview{
+    border: 1px solid black;
+    padding:5px;
+    width: 90%;
+    margin: 15px auto;
+    border-radius: 20px;
+    clear:both;
+    display:block;
+    min-height: 130px;
+}
+
+.title{
+    margin-left: 60px;
+}
+
+.userImg{
+    float:left;
+    margin: 20px;
+}
+
+.imgUser{
+    border-radius: 50%;
+}
+
+.ratingDetail{
+    padding: 20px;
+    margin-left:120px;
+}
+
+.dateTime{
+    font-size: 14px;
+}
+
+.starUser{
+    margin-top:10px;
+}
+
+.content{
+    padding:10px 0;
+}
+
+.img{
+    margin-top:10px;
+}
+
+#notStock{
+    position: relative;
+    left: 20px;
+    width: 800px;
+    top: 25px;
+}

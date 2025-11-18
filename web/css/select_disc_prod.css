@@ -1,0 +1,142 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 21 Apr 2024, 10:46:20 am
+    Author     : Yuki
+*/
+
+h1{
+    text-align: center;
+    font-family: Verdana, sans-serif;
+    font-size: 60px;
+    font-variant: small-caps;
+    margin: 0;
+    padding: 0;
+}
+
+#empty-list{
+    text-align: center;
+    justify-content: center;    
+    align-content: center;
+    font-size: 30px;
+    margin: auto;
+    display: flex;    
+}
+
+#category-selection{
+    font-size: 18px;
+    font-family: "Times New Roman";
+    width: 300px;
+}
+
+.search-bar{
+    margin: 15px auto;
+}
+
+.label{
+    font-size: 18px;
+    font-family: "Times New Roman";
+    padding: 5px 10px;
+}
+
+hr{
+    margin-top: 20px;
+}
+
+#changeLocation {
+    font-size: 20px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    background-color: rgb(153, 187, 255);
+}
+
+.addNew:hover, #changeLocation:hover {
+    background-color: rgb(0, 64, 255);
+    border-color: rgb(0, 64, 255);
+    color: white;
+}
+
+.addNew, .cancelAdd {
+    font-size: 20px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    margin: 10px 5px;
+}
+
+.cancelAdd:hover {
+    border-color: red;
+    background-color: red;
+    color: white;
+}
+
+.prod-img{
+    height: 150px;
+    width: 150px;
+}
+
+.table{
+    height: 390px;
+    overflow: auto;
+}
+
+.record-table input[type="checkbox"]{
+    width: 20px;
+    height: 20px;
+}
+
+.main-content::after, .search-bar::after,  .category-bar::after, .product-display::after, .addNew-bar::after, .price-bar::after{
+    clear: both;
+    content: "";
+    display: table;
+}
+
+.searchBtn{
+    border-radius: 15px;
+    background-color: rgb(153, 187, 255);
+    cursor: pointer;
+}
+
+.searchBtn:hover{
+    background-color: rgb(0, 64, 255);
+    border-color: rgb(0, 64, 255);
+    color: white;
+}
+
+#search-ID{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#search-ID input{
+    font-size: 20px;
+    font-family: "Times New Roman";
+    width: 500px;
+    padding: 3px 10px;
+}
+
+#search-ID button{
+    font-size: 20px;
+    width: 50px;
+    height: 40px;
+    padding: 5px;
+}
+
+.search-bar{
+    margin-top: 10px;
+}
+
+.search-bar span{
+    float: left;
+}
+
+.search-bar span select{
+    font-size: 18px;
+    font-family: "Times New Roman";
+    padding: 5px;
+}
+
+#select-disc-prod .btn{
+    margin-right: 20px !important;
+}

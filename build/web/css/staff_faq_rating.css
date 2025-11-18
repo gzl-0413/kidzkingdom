@@ -1,0 +1,321 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 22 Mar 2024, 5:59:33 pm
+    Author     : Wen Ling
+*/
+
+h1{
+    text-align: center;
+    font-family: Verdana, sans-serif;
+    font-size: 60px;
+    font-variant: small-caps;
+    margin: 0;
+    padding: 0;
+}
+.buttons,.select,.end-date,.start-date{
+    margin: 15px 0 10px 0;
+    font-family: Times New Roman;
+    font-size: 20px;
+}
+
+input#search-bar{
+    width: 300px;
+    margin: 0 auto;
+    height: 30px;
+    padding: 0 10px;
+    border: 1px solid #D0CFCE;
+    outline: none;
+    font-size: 20px;
+    border-radius: 20px;
+    &:focus{
+        border: 1px solid #293949;
+        transition: 0.35s ease;
+        color: black;
+        &::-webkit-input-placeholder{
+            transition: opacity 0.45s ease;
+            opacity: 0;
+        }
+        &::-moz-placeholder {
+            transition: opacity 0.45s ease;
+            opacity: 0;
+        }
+        &:-ms-placeholder {
+            transition: opacity 0.45s ease;
+            opacity: 0;
+        }
+    }
+}
+
+.search-icon{
+    position: relative;
+    top: 15px;
+}
+.search-icon:hover{
+    background-color: #D0CFCE;
+}
+
+.insert,.close{
+    font-size: 20px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    background-color: rgb(153, 187, 255);
+    text-decoration: none;
+}
+.text1{
+    height: 30px;
+    padding-left:15px;
+}
+.insert_btn{
+    margin-bottom: 30px;
+}
+
+.text2{
+    height: 30px;
+}
+.end-date{
+    margin-right: 15px;
+}
+.add{
+    font-size: 25px;
+    padding: 5px 10px;    
+    border-radius: 15px;
+    background-color: rgb(153, 187, 255);
+    margin-right: 25px;
+    text-decoration: none;
+    color:black;
+    border:3px solid black;
+}
+.add:hover{
+    background-color: rgb(0, 64, 255);
+    border-color: rgb(0, 64, 255);
+    color: white;
+}
+.select{
+    width: 120px;
+    margin-left: 5px;
+}
+.submit{
+    background-color: white;
+    border:none;
+}
+.star{
+    background-image: url('filled-star.svg'); 
+    background-size: contain; 
+    background-repeat: no-repeat; 
+    padding-left: 20px;
+}
+.select:hover{
+    border: 1px solid #293949;
+}
+.question,.answer{
+    padding: 5px 10px;
+}
+
+/*@media print{
+    header,footer,button,select,input,a,.action{
+        display:none;
+    }
+    section.main-content{
+        margin-left: -240px;
+        width:100%;
+    }
+    h1{
+        text-align: center;
+        margin-left:auto;
+        margin-right:auto;
+        font-size:32px;
+    }
+    table {
+        margin-left:-5px;
+    }
+
+    td,th {
+        border: 0.1px solid black;  Define border style for cells if needed 
+        padding: 5px;  Optional: Define padding for cells 
+    }
+}
+*/
+
+.action{
+    padding-left: 10px;
+}
+
+.edit-menu .menu-btn {
+    border: none;
+    border-radius: 2px;
+    background-color: transparent;
+}
+
+.edit-menu .menu-btn:hover {
+    cursor: pointer;
+    background-color: lightgrey;
+    color: white;
+}
+
+.edit-menu:hover .menu-btn {
+    background-color: rgba(237, 231, 225, 0.8);
+}
+
+.menu .menu-dropdown {
+    display: none;
+    position: absolute;
+    z-index: 1;
+    width: 53px;
+}
+
+.menu .menu-dropdown a {
+    display: block;
+    background-color: white;
+    color: black;
+    padding: 7px 3px;
+    text-decoration: none;
+    font-size: 11pt;
+}
+
+.menu .menu-dropdown a:hover {
+    cursor: pointer;
+    color: white;
+    padding: 7px 3px;
+    background-color: #293949;
+}
+
+.menu:hover .menu-dropdown {
+    display: block;
+}
+
+.star:hover{
+    background-color: #293949;
+    color:white;
+}
+
+/* Button used to open the contact form - fixed at the bottom of the page */
+.open-button {
+  background-color: #555;
+  color: white;
+  padding: 16px 20px;
+  border: none;
+  cursor: pointer;
+  opacity: 0.8;
+  position: fixed;
+  bottom: 23px;
+  right: 28px;
+  width: 280px;
+}
+
+/* The popup form - hidden by default */
+.form-popup {
+  display: none;
+  bottom: 0;
+  right: 15px;
+  border: 3px solid #f1f1f1;
+  z-index: 9;
+  background-color: white;
+  width: 400px;
+  margin: 0 auto;
+  padding: 20px 20px;
+}
+/* Add styles to the form container */
+.form-container {
+  max-width: 300px;
+  padding: 10px;
+  background-color: white;
+}
+
+/* Full-width input fields */
+.form-container input[type=text], .form-container input[type=password] {
+  width: 100%;
+  padding: 15px;
+  margin: 5px 0 22px 0;
+  border: none;
+  background: #f1f1f1;
+}
+
+/* When the inputs get focus, do something */
+.form-container input[type=text]:focus, .form-container input[type=password]:focus {
+  background-color: #ddd;
+  outline: none;
+}
+
+/* Set a style for the submit/login button */
+.form-container .btn {
+  background-color: #04AA6D;
+  color: white;
+  padding: 16px 20px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  margin-bottom:10px;
+  opacity: 0.8;
+}
+
+td,th{
+        border: 1px solid #D0CFCE; /* Define border style for cells if needed */
+        padding: 5px;
+}
+
+.count,.action{
+    padding: 0 auto;
+}
+.starr{
+    padding: 0;
+    margin: 0;
+    color:yellow;
+}
+.main-content{
+    height:100%;
+}
+
+input#search-bar{
+    height: 40px;
+}
+
+.select{
+    width: 200px;
+}
+
+#search-ID{
+    text-align: center;
+    margin-top:10px;
+}
+
+#search-ID input{
+    font-size: 20px;
+    font-family: "Times New Roman";
+    width: 500px;
+    padding: 3px 10px;
+}
+
+#search-ID button{
+    font-size: 20px;
+    width: 50px;
+    height: 40px;
+    padding: 5px;
+}
+
+.btn{
+    border-radius: 15px;
+    background-color: rgb(153, 187, 255);
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: rgb(0, 64, 255);
+    border-color: rgb(0, 64, 255);
+    color: white;
+}
+
+.submit1{
+    background-color:rgb(153, 187, 255);
+    color: black;
+    font-size:20px;
+    padding:7px 15px;
+    border-radius:20px;
+}
+.submit1:hover{
+    background-color: rgb(0, 64, 255);
+    border-color: rgb(0, 64, 255);
+    color: white;
+}

@@ -1,0 +1,47 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 22 Mar 2024, 8:14:11 pm
+    Author     : Wen Ling
+*/
+
+
+h1 {
+    font-family: Verdana, sans-serif;
+    font-size: 60px;
+    text-align: center;
+}
+.faqImg{
+    border: 5px solid white;
+    border-radius: 20px;
+    margin: 20px 0 20px 135px;
+}
+.faq_table {
+    border: 4px dashed black;
+    border-radius: 15px;
+    margin: 20px auto 70px auto;
+    font-family: Times New Roman;
+    font-size: 18px;
+    border-spacing: 20px;
+    background-color: #FFFAF0;
+    width: 1200px;
+}
+
+.faq_table tr{
+    cursor: pointer;
+}
+
+.question{
+    text-align: left;
+}
+.anwser{
+    text-align: justify;
+    color: #5e5d5b;
+}
+
+.count{
+    width: 25px;
+}
+

@@ -1,0 +1,234 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 8 May 2024, 2:20:37 am
+    Author     : USER
+*/
+
+/* start */
+.main-content{
+    margin: 10px;
+}
+
+.dash-box{
+    border: 1px solid black;
+    border-radius: 15px;
+    margin: 5px;
+    display: flex;
+    width: 590px;
+    height: 400px;
+    float: left;
+
+}
+
+h1{
+    text-align: center;
+    font-family: Verdana, sans-serif;
+    font-size: 20px;
+    font-variant: small-caps;
+    margin: 5px auto;
+}
+
+h1::after{
+    clear: both;
+    content: "";
+    display: table;
+}
+
+/* wen ling */
+.wl{
+    padding:10px;
+}
+.wl caption{
+    font-weight: bold;
+}
+.wl .allRating{
+    clear:both;
+    height:100%;
+}
+.wl p{
+    font-size:14px;
+}
+.wl table th,.wl table td{
+    border: 1px solid #adadac;
+}
+.wl td{
+    padding: 5px 10px;
+}
+.wl .titleBarChart{
+    text-align:center;
+    font-weight: bold;
+}
+.wl .myChart{
+    float:left;
+}
+.wl .scale-score,.wl .star-score{
+    margin-left: 40px;
+    font-size: 14px;
+    float:left;
+}
+.wl .scale-score{
+    margin-top: -20px;
+    border-collapse: collapse;
+}
+.wl .star-score{
+    margin-top: 25px;
+    padding:5px 10px;
+}
+.wl .star-score .star{
+    color: yellow;
+    margin-right: 7px;
+}
+.wl .star-score .stars{
+    margin-bottom: 5px;
+}
+
+.wl .count{
+    vertical-align: top;
+}
+
+.wl .high-low{
+    float:left; 
+    margin-top: -100px;
+    margin-left:40px;
+}
+
+.wl .high-low span{
+    width:100%;
+    text-decoration: underline;
+}
+
+.wl .high-low p{
+    margin-top: 0;
+    margin-right:20px;
+}
+
+.wl .high-low high-detail{
+    clear:both;
+}
+
+.wl .high-low-star{
+    color:yellow;
+}
+
+.wl .high-low .high-low-star{
+    margin-left:0;
+    margin-bottom:15px;
+    margin-right:20px;
+    float:left;
+}
+
+.wl .high-low span,.wl .high-low p,.wl .high-low .highStar{
+    float:left;
+}
+
+/*ZL*/
+.GZL {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.GZL table th, .GZL table td {
+    border: 1px solid #adadac;
+    padding: 5px 5px;
+    text-align: center;
+}
+
+.GZL .custPurTable{
+    margin-top: 15px;
+    border-collapse: collapse;
+    height: 70px;
+    width: 20px;
+}
+
+.GZL .GZL-container {
+    display: flex;
+}
+
+.GZL .label {
+    font-weight: bold;
+    font-size: 15px;
+    text-align: center;
+}
+
+.GZL .custPurChart {
+    margin-left: 10px;
+}
+
+.GZL table th {
+    background-color: #62ccff78;
+}
+
+/*LZ*/
+.LZ {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.LZ #label-product {
+    font-weight: bold;
+    font-size: 15px;
+    text-align: center;
+}
+
+.LZ .product-container {
+    display: flex;
+}
+
+.LZ .product-table {
+    margin-top: 15px;
+    margin-left: 80px;
+    border-collapse: collapse;
+    height: 70px;
+    width: 200px;
+}
+
+.LZ .product-table th {
+    background-color: rgba(211, 187, 251, 0.5);
+}
+
+.LZ .product-table th, .LZ .product-table td {
+    border: 1px solid #adadac;
+    padding: 5px 5px;
+    text-align: center;
+}
+
+/*PJX*/
+.PJX {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.PJX table th, .PJX table td {
+    border: 1px solid #adadac;
+    padding: 5px 5px;
+    text-align: center;
+}
+
+.PJX .ctgSalesTable{
+    margin-top: 15px;    
+    border-collapse: collapse;
+    height: 70px;
+    width: 200px;
+}
+
+.PJX .PJX-container {
+    display: flex;
+}
+
+.PJX .label {
+    font-weight: bold;
+    font-size: 15px;
+    text-align: center;
+}
+
+.PJX .pie {
+    margin-left: 10px;
+    font-size: 18px;
+}
+
+.PJX table th {
+    background-color: #FFCDEA;
+}

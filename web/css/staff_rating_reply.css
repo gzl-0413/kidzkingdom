@@ -1,0 +1,113 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 8 Apr 2024, 10:21:19 pm
+    Author     : Wen Ling
+*/
+
+table.reply{
+    width: 90%;
+    font-size: 20px;
+    padding:20px;
+    margin: 20px auto 0px;
+    padding-bottom: 0px;
+    z-index: 1;
+}
+
+th{
+    text-align: left;
+}
+h1{
+   text-align: center;
+    font-family: Verdana, sans-serif;
+    font-size: 60px;
+    font-variant: small-caps;
+    margin: 0;
+    padding: 0;
+}
+.prodImg{
+    margin-top: 10px;
+}
+
+tr,td{
+    height:50px;
+}
+
+.firstRow{
+    width: 200px;
+}
+
+.secondRow{
+    padding:0 20px;
+}
+.userImg{
+    border-radius: 50%;
+    margin:10px 10px -10px 10px;
+}
+
+.main-content{
+    background-color: rgba(0, 0, 0, 0)  !important;
+}
+
+.modalreply {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    z-index: 1000;
+    display: none;
+    background-color: rgba(0, 0, 0, 0.4) !important;
+    padding-top: 100px;
+    left: 0;
+    top: 0;
+}
+
+#replyForm{
+    position: absolute;
+    border: 1px black solid;
+    background-color: white;
+    border-radius: 15px;
+    height: 350px;
+    width: 1000px;
+    top: 150px;
+    left: 300px;
+    font-size:22px;
+}
+#replyForm table {
+    margin-top:10px;
+    margin-left:200px;
+    width: 680px;
+    height: 150px;
+}
+
+#replyForm table td textArea {
+    font-size: 18px;
+    padding: 5px;
+    margin: 5px;
+    font-family: "Times New Roman";
+    color: black;
+    width: 450px;
+}
+
+#closebtn{
+    border: none;
+    background-color: white;
+    color: gray;
+    font-weight: bold;
+    font-size: 45px;
+    padding: 5px 8px;
+    float: right;
+    margin: 10px 20px;
+    position: relative;
+    top: -75px;
+}
+
+#closebtn:hover{
+    color: red;
+}
+
+.btns{
+    z-index: 0;
+}
+

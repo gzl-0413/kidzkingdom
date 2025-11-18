@@ -1,0 +1,204 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 12 Mar 2024, 10:12:41 pm
+    Author     : User
+*/
+
+@import url('//netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css');
+
+.main-content{
+    position: relative;
+    left: 240px;
+    width: calc(100% - 240px);
+    min-height: 640px;
+    z-index: 2;
+    background-color: white;
+}
+
+.staff_header {
+    color: #5D5F63;
+    font-family: Verdana, sans-serif;
+    flex-direction: column; /* Arrange header content in a column */
+    height: 100%;
+    width:240px;
+    position: fixed;
+    background: #293949;
+    top:0;
+    left:0;
+}
+
+.sidebar {
+    z-index: 1;
+    #leftside-navigation {
+        ul, ul ul {
+            margin: -2px 0 0;
+            padding: 0;
+        }
+        ul {
+            li {
+                list-style-type: none;
+                border-bottom: 1px solid rgba(255,255,255,.05);
+                &.active {
+                    & > a {
+                        color: #1abc9c;
+                    }
+                    ul {
+                        display: block;
+                    }
+                }
+                a {
+                    color: #aeb2b7;
+                    text-decoration: none;
+                    display: block;
+                    padding: 18px 0 18px 25px;
+                    font-size: 15px;
+                    outline: 0;
+                    &:hover {
+                        color: #1abc9c;
+                    }
+                    span {
+                        display: inline-block;
+                    }
+                    i {
+                        width: 20px;
+                        .fa-angle-left, .fa-angle-right {
+                            padding-top: 3px;
+                        }
+                    }
+                }
+            }
+        }
+        ul ul {
+            display: none;
+            li {
+                background: #23313f;
+                margin-bottom: 0;
+                margin-left: 0;
+                margin-right: 0;
+                border-bottom: none;
+                a {
+                    font-size: 15px;
+                    padding-top: 13px;
+                    padding-bottom: 13px;
+                    color: #aeb2b7;
+                }
+            }
+        }
+    }
+}
+
+img.logo{
+    display: block;
+    margin: -10px 40px -20px;
+}
+
+:root {
+    --color-1: #293949;
+}
+
+.bottomBtn {
+    position: relative;
+    bottom: 10px;
+    left: 0;
+    display: flex;
+    justify-content: center; 
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 48px 30px 20px 30px;
+}
+
+.button {
+    width: auto;
+    height: auto;
+}
+
+span {
+    flex: 1 1 0;
+}
+
+.button a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 16px;
+    color: #aeb2b7;
+}
+
+@keyframes shake {
+    from,
+    to {
+        transform: scale(1, 1);
+    }
+    25% {
+        transform: scale(0.9, 1.1);
+    }
+    50% {
+        transform: scale(1.1, 0.9);
+    }
+    75% {
+        transform: scale(0.95, 1.05);
+    }
+}
+
+.wrapper span:hover{
+    color: #1abc9c;
+}
+.logout a {
+    background-color: var(--color-1);
+    float:left;
+}
+
+.logout a:hover {
+    color: #1abc9c;
+    animation: scale 1.2s infinite linear;
+}
+
+@keyframes scale {
+    30% {
+        transform: scale(1.1);
+    }
+    40%,
+    60% {
+        transform: rotate(-2deg) scale(1.1);
+    }
+    50% {
+        transform: rotate(2deg) scale(1.1);
+    }
+    70% {
+        transform: rotate(0deg) scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.profile a {
+    margin-left: -10px;
+    background-color: var(--color-1);
+    float:left;
+}
+
+.profile a:hover {
+    color: #1abc9c;
+    animation: shake 1.4s infinite ease;
+}
+
+.adminLoginPP {
+    width: 20px;
+    height: 20px;
+    border-radius: 3px;
+}
+
+#original-picture {
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+    display: block;
+    margin: 0 auto 20px;
+}
+

@@ -1,0 +1,200 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 4 May 2024, 6:52:36 am
+    Author     : Yuki
+*/
+
+body{
+    width: 100%;
+    font-family: "Times New Roman";
+    margin: 0;
+    padding: 0;
+}
+
+footer{
+    text-align: center; /* Center the text in the footer */
+    font-family: Verdana, sans-serif;
+    font-size: 13px;
+}
+
+footer::before, .dateTimeInfo::after, header::after{
+    clear: both;
+    content: "";
+    display: table;
+}
+
+.logo{
+    float: left;
+    margin: 0px 15px;
+    margin-top: 15px;
+}
+
+.logo img{
+    padding: 0;
+    margin: 0;
+}
+
+.companyNameAdd{
+    height: 130px;
+    float: left;
+}
+
+.companyNameAdd h1{
+    padding-top: 10px;
+}
+
+.companyNameAdd p{
+    align-items: center;
+    justify-content: center;
+}
+
+.dateTimeInfo{
+    float: right;
+    margin-top: 75px;
+    margin-right: 20px;
+}
+
+.title{
+    text-align: center;
+    font-size: 18px;
+}
+
+.title h1{
+    font-size: 32px;
+    margin-bottom: 0;
+    margin-top: 5px;
+}
+
+.title p{
+    margin-top: 10px;
+}
+
+.addNew:hover{
+    background-color: rgb(0, 64, 255);
+    border-color: rgb(0, 64, 255);
+    color: white;
+}
+
+.btn {
+    float: right;
+    margin-right: 50px;
+}
+
+.addNew, .cancelAdd {
+    font-size: 20px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    margin: 10px 5px;
+    cursor: pointer;
+    display: block;
+    float: left;
+}
+
+.cancelAdd:hover {
+    border-color: red;
+    background-color: red;
+    color: white;
+}
+
+.label{
+    font-size: 30px;
+    width: 100%;
+    text-align: center;
+}
+
+.pie{
+    font-size: 25px;
+    padding: 0px;
+}
+
+.table{
+    width: 100%;
+    margin-top: 20px;
+}
+
+.report-table{
+    width: 80%;
+    margin: auto;
+    font-size: 20px;
+    border-collapse: collapse;
+}
+
+.report-table th, .report-table td{
+    border: 1px solid black;
+    padding: 5px 10px;
+}
+
+.page-break {
+    page-break-after: always; /* Add page break after this element */
+}
+
+.report-table thead {
+    background-color: #A0DEFF;
+}
+
+@media print {
+    .logo{
+        margin-left: 0;
+    }
+
+    .dateTimeInfo{
+        margin-right: 0;
+    }
+    
+    h1{
+        margin-top: -10px;
+        margin-bottom: 5px;
+    }
+
+    .report-table{
+        width: 100%;
+        margin-top: -70px;
+    }
+
+    .label{
+        margin-bottom: 0px;
+        padding-bottom: 0;
+    }
+
+    .pie{
+        width: 100%;
+        height: 50px;
+        margin-top: -60px;
+    }
+
+    .btn{
+        display: none;
+    }
+
+    footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        background-color: #f2f2f2;
+        padding: 5px;
+        text-align: center;
+        margin-bottom: 0;
+        line-height: 20px;
+        height: 20px;
+    }
+    
+    .content{
+        margin-top: -15px;
+    }
+    
+    
+/*    add*/
+    .custPurUsername {
+        width: 200px;
+    }
+    
+    .line{
+        width: 100%;
+        height: 50px;
+        margin-top: -120px;
+        margin-bottom: -180px;
+    }
+}

@@ -1,0 +1,113 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 29 Apr 2024, 2:20:39 pm
+    Author     : Yuki
+*/
+
+.staff-form::after, .btn::after{
+    clear: both;
+    content: "";
+    display: table;
+}
+
+.important{
+    color: red;
+    font-style: bold;
+}
+
+.errMsg{
+    color: red;
+}
+
+.staff-form{
+    justify-content: center;
+    align-content: center;
+    min-height: 570px;
+}
+
+.staff-form table{
+    margin: auto;
+    font-size: 18px;
+    padding-top: 20px;
+    width: 1000px;
+    font-family: "Times New Roman";
+}
+
+.staff-form table td{
+    padding: 5px 10px;
+}
+
+.staff-form table td input, .staff-form table td textarea{
+    font-size: 18px;
+    padding: 5px;
+    margin: 5px;
+    font-family: "Times New Roman";
+    color: black;
+    width: 650px;
+    text-align: justify;
+}
+
+.staff-form table td select{
+    font-size: 18px;
+    padding: 5px;
+    margin: 5px;
+    font-family: "Times New Roman";
+    color: black;
+    width: 500px;
+    padding-right: 10px;
+}
+
+.staff-form table td input[type="radio"]{
+    width: auto;
+}
+
+.staff-form table td label{
+    margin-right: 20px;
+}
+
+.addNew:hover, .extraBtn:hover{
+    background-color: rgb(0, 64, 255);
+    border-color: rgb(0, 64, 255);
+    color: white;
+}
+
+.btn {
+    float: right;
+    margin-right: 120px;
+}
+
+.addNew, .cancelAdd {
+    font-size: 20px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    margin: 10px 5px;
+    cursor: pointer;
+    display: block;
+    float: left;
+}
+
+.cancelAdd:hover {
+    border-color: red;
+    background-color: red;
+    color: white;
+}
+
+.selection{
+    display: none;
+}
+
+#statusField{
+    display: none;
+}
+
+.extraBtn{
+    font-size: 20px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    background-color: rgb(153, 187, 255);
+    cursor: pointer;
+    margin: 5px 0px;
+}
